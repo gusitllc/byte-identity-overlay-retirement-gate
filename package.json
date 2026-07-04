@@ -1,0 +1,27 @@
+{
+  "name": "byte-identity-overlay-retirement-gate",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: Proving a baked container image already carries live hot-patched code before deleting ConfigMap subPath overlays — a three-way, per-class, bidirectionally-lossless retirement gate",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/byte-identity-overlay-retirement-gate",
+  "keywords": [
+    "configmap subPath overlay",
+    "byte-identity retirement gate",
+    "kubernetes hot-patch retirement",
+    "deploy-cd drift elimination",
+    "three-way reconciliation",
+    "provably lossless cutover",
+    "mount-shadow safety",
+    "loader-precedence classification"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

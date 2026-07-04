@@ -1,0 +1,14 @@
+{
+  "name": "byte-identity-overlay-retirement-gate",
+  "description": "Proving a baked container image already carries live hot-patched code before deleting ConfigMap subPath overlays — a three-way, per-class, bidirectionally-lossless retirement gate",
+  "topics": [
+    "kubernetes",
+    "configmap",
+    "drift-elimination",
+    "deploy-cd",
+    "hot-patch",
+    "defensive-publication"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

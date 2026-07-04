@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Byte-Identity Overlay-Retirement Gate"
+abstract: >-
+  This defensive publication discloses a computer-implemented gate that makes the retirement of file-shadowing mount overlays (e.g. Kubernetes ConfigMap `subPath` mounts) provably lossless in both directions. A canonical four-tuple map (configmap, key, repo-source-of-truth, class) drives a two-class model: GROUP A overlays that are already shadowed by loader precedence (the image copy is authoritative) and GROUP B overlays whose `subPath` directly shadows the baked file (the overlay *is* the running code). For every entry the gate dumps the live overlay content from the cluster, reads the repository source, and performs a trailing-newline-insensitive byte comparison. Any drift fails the gate; a `--write-live` mode drops a `.live` snapshot for manual merge. Only a fully clean gate unlocks a destructive `--cutover` that deletes the overlays and restarts the workload. The novel element is three-way reasoning (live overlay vs. baked image vs. repository) gating a destructive mount removal on proven byte identity, with per-class safety semantics. Published to establish dated public prior art. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - configmap subPath overlay
+  - byte-identity retirement gate
+  - kubernetes hot-patch retirement
+  - deploy-cd drift elimination
+  - three-way reconciliation
+  - provably lossless cutover
+  - mount-shadow safety
+  - loader-precedence classification
+repository-code: "https://github.com/gusitllc/byte-identity-overlay-retirement-gate"
